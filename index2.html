@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MATO MEDIA TZ - Premium Music & Business Solutions</title>
+    <meta name="description" content="MATO MEDIA TZ offers music distribution, account promotion, and website development services. Make your music available on Boomplay, Spotify, Apple Music, and more.">
+    <meta name="keywords" content="music distribution, music promotion, artist services, increase streams, blue tick, website development, Boomplay, Spotify, Apple Music, MATO MEDIA TZ">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Montserrat:wght@700;900&display=swap');
+
+        :root {
+            --primary-color: #121212;
+            --secondary-color: #1c1c1c;
+            --accent-color: #00C9A7;
+            --highlight-color: #7b21ff;
+            --text-color: #e0e0e0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--primary-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        /* --- Header --- */
+        .header {
+            background-color: var(--secondary-color);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap; /* Added for mobile responsiveness */
+        }
+        
+        .logo img {
+            height: 60px;
+            width: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--accent-color);
+            box-shadow: 0 0 10px rgba(0, 201, 167, 0.5);
+            transition: transform 0.3s ease;
+        }
+
+        .nav {
+            flex-grow: 1; /* Allows nav to take available space */
+            text-align: right;
+        }
+
+        .nav ul {
+            list-style: none;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end; /* Aligns links to the right */
+            gap: 1.5rem;
+        }
+
+        .nav ul li a {
+            color: var(--text-color);
+            text-decoration: none;
+            font-size: 1rem;
+            transition: color 0.3s;
+        }
+
+        .nav ul li a:hover {
+            color: var(--accent-color);
+        }
+
+        .nav .btn-signup {
+            background-color: var(--highlight-color);
+            padding: 0.7rem 1.5rem;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+
+        .nav .btn-signup:hover {
+            background-color: #8c42ff;
+        }
+
+        /* Language Switcher */
+        .language-switcher {
+            display: flex;
+            align-items: center;
+            margin-left: 1rem;
+        }
+        
+        .language-switcher button {
+            background-color: transparent;
+            color: var(--text-color);
+            border: 2px solid var(--text-color);
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 600;
+            margin-left: 0.5rem;
+        }
+
+        .language-switcher button.active {
+            background-color: var(--accent-color);
+            color: var(--primary-color);
+            border-color: var(--accent-color);
+        }
+        
+        /* Language content */
+        .lang-sw {
+            display: none;
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            height: 80vh;
+            background-image: url('home1.jpg');
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(18, 18, 18, 0.8);
+            z-index: 2;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 3;
+            padding: 0 1rem;
+        }
+        
+        .hero-content h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 3.5rem;
+            font-weight: 900;
+            background: linear-gradient(to right, var(--accent-color), var(--highlight-color));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1rem;
+        }
+        
+        .hero-content p {
+            font-size: 1.25rem;
+            max-width: 600px;
+            margin: 0 auto 2rem;
+        }
+        
+        .hero-content a {
+            padding: 0.9rem 2.5rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            color: var(--text-color);
+            background: linear-gradient(90deg, var(--accent-color), var(--highlight-color));
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 201, 167, 0.4);
+        }
+        
+        .hero-content a:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0, 201, 167, 0.6);
+        }
+        
+        /* --- Sehemu Mpya ya Muziki - Kadi Kubwa --- */
+        .featured-music {
+            padding: 5rem 0;
+            text-align: center;
+        }
+
+        .featured-music-card {
+            background-color: var(--secondary-color);
+            padding: 2.5rem;
+            border-radius: 15px;
+            max-width: 600px;
+            margin: auto;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .featured-music-card img {
+            width: 100%;
+            max-width: 300px;
+            height: auto;
+            border-radius: 12px;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.4);
+        }
+
+        .featured-music-card h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+            background: linear-gradient(to right, var(--accent-color), var(--highlight-color));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .featured-music-card p {
+            font-size: 1.2rem;
+            color: var(--text-color);
+            margin-bottom: 2rem;
+        }
+        
+        .featured-music-card .boomplay-link {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background-color: var(--accent-color);
+            color: var(--primary-color);
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+        
+        .featured-music-card .boomplay-link:hover {
+            background-color: #00A389;
+            transform: scale(1.05);
+        }
+
+        .featured-music-card .boomplay-link i {
+            margin-right: 0.8rem;
+        }
+
+        /* --- Section Titles --- */
+        .section-title {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 3.5rem;
+            background: linear-gradient(to right, var(--accent-color), var(--highlight-color));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* --- Services Section --- */
+        .services {
+            padding: 6rem 0;
+            text-align: center;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .service-item {
+            background-color: var(--secondary-color);
+            padding: 2.5rem;
+            border-radius: 12px;
+            text-align: left;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+            border-bottom: 3px solid transparent;
+        }
+
+        .service-item:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: 0 15px 30px rgba(0, 201, 167, 0.3);
+            border-bottom-color: var(--accent-color);
+        }
+
+        .service-item .icon {
+            font-size: 3.5rem;
+            color: var(--accent-color);
+            margin-bottom: 1.5rem;
+            filter: drop-shadow(0 0 5px rgba(0, 201, 167, 0.5));
+        }
+
+        .service-item h3 {
+            font-size: 1.7rem;
+            margin-bottom: 1rem;
+            color: var(--text-color);
+        }
+        
+        .service-item p {
+            font-size: 1.05rem;
+            color: var(--text-color);
+        }
+        
+        .service-item .platform-icons {
+            margin-top: 1.5rem;
+            display: flex;
+            gap: 1.2rem;
+            flex-wrap: wrap; /* Added for mobile responsiveness */
+        }
+
+        .service-item .platform-icons i {
+            font-size: 2.2rem;
+            color: var(--text-color);
+            transition: color 0.3s;
+        }
+
+        .service-item .platform-icons i:hover {
+            color: var(--accent-color);
+        }
+
+        /* --- Testimonials Section --- */
+        .testimonials {
+            padding: 5rem 0;
+            text-align: center;
+            background-color: var(--primary-color);
+        }
+
+        .testimonial-card {
+            background-color: var(--secondary-color);
+            padding: 2rem;
+            border-radius: 12px;
+            max-width: 600px;
+            margin: 0 auto;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        .testimonial-card blockquote {
+            font-style: italic;
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+            color: var(--text-color);
+        }
+        
+        .testimonial-card img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--accent-color);
+            margin-bottom: 0.5rem;
+        }
+        
+        .testimonial-card cite {
+            display: block;
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: var(--accent-color);
+        }
+
+        /* --- About Section --- */
+        .about {
+            padding: 5rem 0;
+            text-align: center;
+        }
+
+        .about-content {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 2rem;
+        }
+        
+        .about-image {
+            flex: 1;
+            min-width: 300px;
+            text-align: center;
+        }
+        
+        .about-image img {
+            max-width: 100%;
+            border-radius: 10px;
+        }
+        
+        .about-text {
+            flex: 2;
+            text-align: left;
+        }
+        
+        .about-text p {
+            margin-bottom: 1rem;
+            font-size: 1rem;
+        }
+        
+        /* --- Mawasiliano Section --- */
+        .contact {
+            padding: 5rem 0;
+            text-align: center;
+            background-color: var(--secondary-color);
+        }
+        
+        .contact .contact-info {
+            background-color: var(--primary-color);
+            padding: 3rem;
+            border-radius: 12px;
+            max-width: 700px;
+            margin: auto;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        
+        .contact .contact-info p {
+            font-size: 1.2rem;
+            margin-bottom: 1.2rem;
+            color: var(--text-color);
+        }
+        
+        .contact .contact-info i {
+            margin-right: 0.8rem;
+            color: var(--accent-color);
+        }
+        
+        .contact .contact-info a {
+            color: var(--text-color);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .contact .contact-info a:hover {
+            color: var(--accent-color);
+        }
+
+        /* --- Footer --- */
+        .footer {
+            background-color: var(--primary-color);
+            padding: 3rem 0;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .footer .social-icons a {
+            color: var(--text-color);
+            font-size: 1.5rem;
+            margin: 0 1rem;
+            transition: color 0.3s;
+        }
+        
+        .footer .social-icons a:hover {
+            color: var(--accent-color);
+        }
+        
+        .footer .contact-info {
+            margin-top: 1.5rem;
+        }
+
+        .lang-sw {
+            display: none;
+        }
+
+        /* --- Media Queries for Responsiveness --- */
+        @media (max-width: 992px) {
+            .nav ul {
+                gap: 1rem;
+            }
+            .nav ul li a {
+                font-size: 0.9rem;
+            }
+            .hero-content h1 {
+                font-size: 3rem;
+            }
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header .container {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .nav {
+                width: 100%;
+                text-align: left;
+                margin-top: 1rem;
+            }
+            .nav ul {
+                flex-wrap: wrap;
+                justify-content: flex-start;
+                gap: 0.8rem;
+            }
+            .nav ul li {
+                margin: 0.5rem 0.5rem 0.5rem 0;
+            }
+            .language-switcher {
+                margin-top: 1rem;
+                align-self: flex-end;
+            }
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+            .hero-content p {
+                font-size: 1.1rem;
+            }
+            .section-title {
+                font-size: 1.8rem;
+            }
+            .about-content {
+                flex-direction: column;
+            }
+            .about-text {
+                text-align: center;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+            .hero-content p {
+                font-size: 1rem;
+            }
+            .service-item {
+                padding: 1.5rem;
+            }
+            .service-item .icon {
+                font-size: 2.5rem;
+            }
+            .featured-music-card {
+                padding: 1.5rem;
+            }
+            .featured-music-card h3 {
+                font-size: 1.5rem;
+            }
+            .featured-music-card p {
+                font-size: 1rem;
+            }
+            .contact .contact-info {
+                padding: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="MATO LOGO OG  (1).jpg" alt="MATO MEDIA TZ Logo">
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#hero"><span data-lang="sw">Nyumbani</span><span data-lang="en">Home</span></a></li>
+                    <li><a href="#featured-music"><span data-lang="sw">Wimbo Mpya</span><span data-lang="en">New Song</span></a></li>
+                    <li><a href="#services"><span data-lang="sw">Huduma</span><span data-lang="en">Services</span></a></li>
+                    <li><a href="#testimonials"><span data-lang="sw">Maoni</span><span data-lang="en">Testimonials</span></a></li>
+                    <li><a href="#about"><span data-lang="sw">Kuhusu Sisi</span><span data-lang="en">About Us</span></a></li>
+                    <li><a href="#contact"><span data-lang="sw">Mawasiliano</span><span data-lang="en">Contact</span></a></li>
+                    <li><a href="https://wa.me/255719558569" class="btn-signup"><span data-lang="sw">Jiunge</span><span data-lang="en">Sign Up</span></a></li>
+                </ul>
+            </nav>
+            <div class="language-switcher">
+                <button id="lang-sw">SW</button>
+                <button id="lang-en" class="active">EN</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <h1><span data-lang="sw">SAMBAZA MUZIKI WAKO</span><span data-lang="en">DISTRIBUTE YOUR MUSIC</span></h1>
+                <p><span data-lang="sw">Fanya muziki wako upatikane kwenye Spotify, Apple Music, YouTube, TikTok na huduma zaidi ya 40 za muziki duniani kote.</span><span data-lang="en">Make your music available on Spotify, Apple Music, YouTube, TikTok and more than 40 music services worldwide.</span></p>
+                <a href="https://wa.me/255719558569" class="btn-signup"><span data-lang="sw">Jisajili Sasa</span><span data-lang="en">Register Now</span></a>
+            </div>
+        </section>
+        
+        <section id="featured-music" class="featured-music">
+            <div class="container">
+                <h2 class="section-title"><span data-lang="sw">Wimbo wetu mpya</span><span data-lang="en">Our New Song</span></h2>
+                <div class="featured-music-card">
+                    <img src="Screenshot 2025-09-25 005811.png" alt="Sheby Medicine ft Country Wizzy - Love">
+                    <h3>Love</h3>
+                    <p>Sheby Medicine ft Country Wizzy</p>
+                    <a href="https://www.boomplay.com/albums/76032323" class="boomplay-link">
+                        <i class="fas fa-play"></i> <span data-lang="sw">Sikiliza Boomplay</span><span data-lang="en">Listen on Boomplay</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="services">
+            <div class="container">
+                <h2 class="section-title"><span data-lang="sw">Huduma Zetu</span><span data-lang="en">Our Services</span></h2>
+                <div class="services-grid">
+                    <div class="service-item">
+                        <i class="fas fa-compact-disc icon"></i>
+                        <h3><span data-lang="sw">Usambazaji wa Muziki</span><span data-lang="en">Music Distribution</span></h3>
+                        <p><span data-lang="sw">Tunasambaza nyimbo zako kwenye majukwaa zaidi ya 150 ya kidijitali duniani kote, ikiwemo Audiomack, Boomplay, Spotify, Deezer, TikTok, Apple Music, YouTube, na mengine mengi.</span><span data-lang="en">We distribute your songs to more than 150 digital platforms worldwide, including Audiomack, Boomplay, Spotify, Deezer, TikTok, Apple Music, YouTube, and many more.</span></p>
+                        <div class="platform-icons">
+                            <i class="fab fa-spotify"></i>
+                            <i class="fab fa-apple"></i>
+                            <i class="fab fa-youtube"></i>
+                            <i class="fab fa-tiktok"></i>
+                            <i class="fas fa-music"></i> </div>
+                    </div>
+                    <div class="service-item">
+                        <i class="fas fa-chart-line icon"></i>
+                        <h3><span data-lang="sw">Ukuzaji wa Akaunti</span><span data-lang="en">Account Promotion</span></h3>
+                        <p><span data-lang="sw">Tunakuza akaunti za aina zote. Tunakusaidia kuongeza followers, likes, views, na comments kwenye akaunti zako.</span><span data-lang="en">We promote all types of accounts. We help you increase followers, likes, views, and comments on your accounts.</span></p>
+                    </div>
+                    <div class="service-item">
+                        <i class="fas fa-play-circle icon"></i>
+                        <h3><span data-lang="sw">Kuongeza Streams & Plays</span><span data-lang="en">Increase Streams & Plays</span></h3>
+                        <p><span data-lang="sw">Tunahakikisha nyimbo zako zinapata msikilizaji zaidi kwa kuongeza streams & plays kwenye majukwaa ya Audiomack, Spotify, na Boomplay.</span><span data-lang="en">We ensure your songs get more listeners by increasing streams & plays on Audiomack, Spotify, and Boomplay platforms.</span></p>
+                    </div>
+                    <div class="service-item">
+                        <i class="fas fa-shield-alt icon"></i>
+                        <h3><span data-lang="sw">Ulinzi wa Akaunti</span><span data-lang="en">Account Protection</span></h3>
+                        <p><span data-lang="sw">Tunarejesha akaunti zilizoibiwa au kufungiwa na tunaziwekea ulinzi imara.</span><span data-lang="en">We recover stolen or locked accounts and provide them with strong protection.</span></p>
+                    </div>
+                    <div class="service-item">
+                        <i class="fas fa-laptop-code icon"></i>
+                        <h3><span data-lang="sw">Utengenezaji wa Website</span><span data-lang="en">Website Development</span></h3>
+                        <p><span data-lang="sw">Tunatengeneza website na blog kwa ajili ya biashara na kampuni yako.</span><span data-lang="en">We develop websites and blogs for your business and company.</span></p>
+                    </div>
+                    <div class="service-item">
+                        <i class="fas fa-award icon"></i>
+                        <h3><span data-lang="sw">Uthibitishaji (Blue Tick)</span><span data-lang="en">Verification (Blue Tick)</span></h3>
+                        <p><span data-lang="sw">Tunakusaidia kupata alama ya uthibitisho (blue tick) kwenye Instagram, TikTok, Facebook, na Twitter.</span><span data-lang="en">We help you get a verification badge (blue tick) on Instagram, TikTok, Facebook, and Twitter.</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials" class="testimonials">
+            <div class="container">
+                <h2 class="section-title"><span data-lang="sw">Wateja Wetu Wanasema</span><span data-lang="en">What Our Clients Say</span></h2>
+                <div class="testimonial-card">
+                    <blockquote>
+                        <span data-lang="sw">"Huduma za MATO MEDIA TZ zimebadilisha maisha yangu ya kimuziki! Nilipata streams nyingi na akaunti yangu ya Boomplay imekuwa maarufu zaidi. Asante sana kwa kazi nzuri!"</span>
+                        <span data-lang="en">"MATO MEDIA TZ's services have changed my music career! I got many streams and my Boomplay account has become more popular. Thank you so much for the great work!"</span>
+                    </blockquote>
+                    <img src="https://via.placeholder.com/80" alt="Picha ya Msanii">
+                    <cite><span data-lang="sw">Jina la Msanii</span><span data-lang="en">Artist's Name</span></cite>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title"><span data-lang="sw">Kuhusu Sisi</span><span data-lang="en">About Us</span></h2>
+                <div class="about-content">
+                    <div class="about-image">
+                        <img src="about.jpg" alt="Kuhusu MATO MEDIA TZ">
+                    </div>
+                    <div class="about-text">
+                        <h3><span data-lang="sw">Dhamira Yetu</span><span data-lang="en">Our Mission</span></h3>
+                        <p><span data-lang="sw">Sisi ni jukwaa la kidijitali linalotoa suluhisho kwa wasanii na wafanyabiashara. Tumejitolea kutoa huduma za hali ya juu zinazowasaidia wateja wetu kukua na kufanikiwa katika ulimwengu wa kidijitali.</span><span data-lang="en">We are a digital platform that provides solutions for artists and businesses. We are committed to providing high-quality services that help our clients grow and succeed in the digital world.</span></p>
+                        <p><span data-lang="sw">Tunaamini katika ubora, uaminifu, na uwazi katika kila kitu tunachofanya. Timu yetu ina wataalam wenye uzoefu ambao wako tayari kukusaidia kutimiza malengo yako ya kimtandao.</span><span data-lang="en">We believe in quality, reliability, and transparency in everything we do. Our team has experienced experts who are ready to help you achieve your online goals.</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title"><span data-lang="sw">Mawasiliano</span><span data-lang="en">Contact</span></h2>
+                <div class="contact-info">
+                    <p><i class="fas fa-phone-alt"></i> <span data-lang="sw">Simu:</span><span data-lang="en">Phone:</span> <a href="tel:+255719558569">+255 719 558 569</a></p>
+                    <p><i class="fas fa-envelope"></i> <span data-lang="sw">Barua Pepe:</span><span data-lang="en">Email:</span> <a href="mailto:matomediatz@gmail.com">matomediatz@gmail.com</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+            <div class="contact-info">
+                <p>&copy; <script>document.write(new Date().getFullYear())</script> MATO MEDIA TZ. <span data-lang="sw">Haki zote zimehifadhiwa.</span><span data-lang="en">All rights reserved.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const langSw = document.getElementById('lang-sw');
+        const langEn = document.getElementById('lang-en');
+        
+        function setLanguage(lang) {
+            document.querySelectorAll('[data-lang]').forEach(element => {
+                element.style.display = 'none';
+            });
+            document.querySelectorAll(`[data-lang="${lang}"]`).forEach(element => {
+                element.style.display = 'inline';
+            });
+            document.documentElement.lang = lang;
+        }
+
+        langSw.addEventListener('click', () => {
+            setLanguage('sw');
+            langSw.classList.add('active');
+            langEn.classList.remove('active');
+        });
+
+        langEn.addEventListener('click', () => {
+            setLanguage('en');
+            langEn.classList.add('active');
+            langSw.classList.remove('active');
+        });
+
+        // Set default language on page load
+        setLanguage('en');
+    </script>
+</body>
+</html>
